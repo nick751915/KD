@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "deploy": "npm run build && gh-pages -d dist --dotfiles"
+    "deploy": "vite build --mode gh-pages && gh-pages -d dist --dotfiles"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
