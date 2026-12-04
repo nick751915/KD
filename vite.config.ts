@@ -6,6 +6,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/KD/',
     plugins: [
       react(),
       tailwindcss(),
@@ -13,30 +14,30 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
-          id: '/',
+          id: '/KD/',
           name: 'StockLedger 股海帳本',
           short_name: '股海帳本',
           description: '專為 iOS 與行動裝置打造的股票買賣紀錄、移動平均成本計算與即時投資組合損益分析工具。',
           theme_color: '#0F172A',
           background_color: '#F7F8FA',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+          start_url: '/KD/',
+          scope: '/KD/',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/KD/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/KD/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/KD/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',

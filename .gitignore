@@ -1,9 +1,26 @@
-node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
+# 1. 敏感資訊與環境變數
+.env
 .env*
 !.env.example
+*.pem
+*.key
+
+# 2. 肥大套件與編譯產物
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+*.tsbuildinfo
+coverage/
+
+# 3. 系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# 4. 本機執行資料
 data/
